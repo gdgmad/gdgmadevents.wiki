@@ -1,0 +1,7 @@
+Here we're going to define what kind of questions we want the bot to answer. This will be implemented with cloud functions.
+
+1. When is the next event?
+2. What were the past events?
+
+Feel free to suggest your own questions that you'd want data for!
+
