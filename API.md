@@ -1,6 +1,7 @@
 The cloud function is hosted here: https://us-central1-gdgmadevents.cloudfunctions.net/event/.
 
 Don't forget to add the trailing '/' otherwise it won't work.
+For testing purposes use the mock data here
 
 Below is the sample response format ready to consume:
 ```
